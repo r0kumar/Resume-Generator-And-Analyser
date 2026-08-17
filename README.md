@@ -1,6 +1,6 @@
 # Resume Generator and Analyser
 
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-blue)](https://github.com/Himanshu-04-coder/Resume-Generator-And-Analyser)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-blue)](https://github.com/r0kumar/Resume-Generator-And-Analyser)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 [![JavaScript](https://img.shields.io/badge/JavaScript-71.5%25-yellow)](https://www.javascript.com/)
 [![SCSS](https://img.shields.io/badge/SCSS-28.1%25-pink)](https://sass-lang.com/)
@@ -75,8 +75,7 @@ Before you begin, ensure you have the following installed:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Himanshu-04-coder/Resume-Generator-And-Analyser.git
-   cd Resume-Generator-And-Analyser
+   git clone https://github.com/r0kumar/Resume-Generator-And-Analyser
    ```
 
 2. **Install Backend Dependencies**
@@ -210,8 +209,8 @@ Have an idea? Open an issue and describe:
 
 ## 📞 Support
 
-- **Issues**: [GitHub Issues](https://github.com/Himanshu-04-coder/Resume-Generator-And-Analyser/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/Himanshu-04-coder/Resume-Generator-And-Analyser/discussions)
+- **Issues**: [GitHub Issues](https://github.com/r0kumar/Resume-Generator-And-Analyser)
+- **Discussions**: [GitHub Discussions](https://github.com/r0kumar/Resume-Generator-And-Analyser)
 
 
 ## 📊 Project Statistics
@@ -234,14 +233,14 @@ Have an idea? Open an issue and describe:
 
 ## 📫 Contact
 
-- **Author**: Himanshu-04-coder
-- **GitHub Profile**: [@Himanshu-04-coder](https://github.com/Himanshu-04-coder)
+- **Author**: @r0kumar
+- **GitHub Profile**: [@r0kumar](https://github.com/r0kumar)
 
 ---
 
 **⭐ If you find this project helpful, please consider giving it a star!**
-
+https://github.com/r0kumar
 ## LIVE APPLICATION
 - Link `https://resume-analyzer-and-report-generator.netlify.app/register`
 
-Made with ❤️ by [Himanshu-04-coder](https://github.com/Himanshu-04-coder)
+Made with ❤️ by [r0kumar](https://github.com/r0kumar)
